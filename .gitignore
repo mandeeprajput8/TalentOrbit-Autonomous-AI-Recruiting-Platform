@@ -1,0 +1,34 @@
+# Next.js
+.next/
+out/
+build/
+dist/
+.vercel/
+
+# Dependencies & Virtual Environments
+node_modules/
+.venv/
+venv/
+env/
+.virtualenv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Sensitive / Generated files
+*.pem
+*.key
+*.tsbuildinfo
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,143 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 216 25% 97%;
+    --foreground: 218 41% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 218 41% 15%;
+    --primary: 217 51% 13%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 216 49% 18%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 80 85% 69%;
+    --accent-foreground: 217 51% 13%;
+    --border: 213 28% 92%;
+    --radius: 0.75rem;
+  }
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #F5F7FA;
+  color: #172337;
+  font-family: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Dark Mode: Deep Navy to Emerald/Acid-Lime Atmospheric Canvas (matching reference) */
+html.dark body {
+  background-color: #081526;
+  background-image:
+    radial-gradient(ellipse 60% 45% at 95% 4%, rgba(140, 245, 82, 0.34) 0%, rgba(42, 118, 102, 0.28) 38%, rgba(8, 21, 38, 0) 78%),
+    linear-gradient(135deg, #071220 0%, #0B1B30 58%, #10283B 100%);
+  background-attachment: fixed;
+  color: #F1F5F9;
+}
+
+/* Dark Mode Surface & Text Token Overrides (preserves Light Mode 100%) */
+html.dark .bg-\[\#F5F7FA\] {
+  background-color: transparent !important;
+}
+
+html.dark section.bg-\[\#F5F7FA\] {
+  background-color: transparent !important;
+}
+
+html.dark .bg-white {
+  background-color: rgba(16, 29, 50, 0.86) !important;
+  backdrop-filter: blur(12px);
+}
+
+html.dark .bg-white\/5,
+html.dark .hover\:bg-slate-50:hover,
+html.dark .hover\:bg-slate-50\/70:hover,
+html.dark .hover\:bg-white:hover {
+  background-color: rgba(23, 41, 68, 0.9) !important;
+}
+
+html.dark .border-\[\#E5EAF0\] {
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+html.dark .text-\[\#172337\],
+html.dark .text-\[\#101D32\] {
+  color: #F1F5F9 !important;
+}
+
+html.dark .text-\[\#64748B\] {
+  color: #CBD5E1 !important;
+}
+
+html.dark .text-\[\#94A3B8\] {
+  color: #94A3B8 !important;
+}
+
+/* Keep dark text inside bright Acid Lime & white-text buttons in Dark Mode */
+html.dark .bg-\[\#C6F36B\],
+html.dark .bg-\[\#C6F36B\] * {
+  color: #101D32 !important;
+}
+
+html.dark .bg-\[\#101D32\] {
+  background-color: #172944 !important;
+  color: #FFFFFF !important;
+}
+
+html.dark header.bg-\[\#101D32\] {
+  background-color: rgba(11, 20, 36, 0.9) !important;
+  backdrop-filter: blur(12px);
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: rgba(11, 20, 36, 0.8) !important;
+  color: #F1F5F9 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean enterprise scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F7FA;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #081526;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #1E3557;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
